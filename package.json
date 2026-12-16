@@ -39,7 +39,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.0",
     "dotenv": "^16.4.5",
-    "glob": "^14.0.6",
+    "glob": "^14.0.7",
     "gray-matter": "^4.0.3",
     "micromatch": "^4.0.8",
     "zod": "^4.6.6"
@@ -53,9 +53,9 @@
     "@types/yargs": "^17.0.33",
     "husky": "^9.1.7",
     "prettier": "^3.4.2",
-    "release-please": "^16.3.1",
+    "release-please": "^17.12.1",
     "typescript": "^5.3.3",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.12"
   },
   "engines": {
     "node": ">=18.0.0"
